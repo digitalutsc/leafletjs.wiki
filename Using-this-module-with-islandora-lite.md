@@ -6,7 +6,7 @@
 
    b. Check "Create a page"
 
-3. In Page Settings
+3. In "Page" Display
 
    a. Have fields configured like this 
 
@@ -24,7 +24,7 @@
 
    <img width="600" alt="image" src="https://github.com/user-attachments/assets/c4f5fff8-3914-4afd-90a6-dba2f440bb67" />
 
-   c. In Path Settings, add a path e.g. /export . IMPORTANT: Add a filename. In "Attach to" choose page
+   c. In Path Settings, add a path e.g. /export . IMPORTANT: Add a filename in File Storage/Download Settings before saving. In "Attach to" choose page.
 
    d. For large datasets, in Export settings, change "Method:" to batch (batch size 100)
 
@@ -32,7 +32,7 @@
 
 5. Go to the page url, find csv icon and click on it. Download file after export complete. 
 
-Ensure csv format is same
+Ensure csv format is same as below
 
 <img width="1000"  alt="image" src="https://github.com/user-attachments/assets/25cc2ce1-a194-4332-9f5f-7d482f7f1bca" />
 
