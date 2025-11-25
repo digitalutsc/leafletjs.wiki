@@ -1,4 +1,4 @@
-## Using Views Data Export module to generate csv
+# Using Views Data Export module to generate csv
 1. Download and enable [module](https://www.drupal.org/project/views_data_export) 
 2. Go to views and add view
 
@@ -29,4 +29,32 @@
    d. For large datasets, in Export settings, change "Method:" to batch (batch size 100)
 
    e. Save
+
+5. Go to the page url, find csv icon and click on it. Download file after export complete. 
+
+Ensure csv format is same
+
+<img width="1000"  alt="image" src="https://github.com/user-attachments/assets/25cc2ce1-a194-4332-9f5f-7d482f7f1bca" />
+
+# Using module
+1. Install module
+2. Place block
+
+   a. Go to Structure > Block layout
+
+   b. Click "Place block"
+
+   c. Search for "LeafletJS"
+
+   d. In block configuration, change configuration as needed. Upload the csv generated in Location Data File
+
+   <img width="500" alt="image" src="https://github.com/user-attachments/assets/b02606a3-e734-4502-944f-95b717139f4c" />
+
+   e. Save
+
+# 10,000 locations map 
+
+<img height="500"  alt="image" src="https://github.com/user-attachments/assets/d1a4b317-7d74-4d45-ad85-990de8888fd4" />
+
+<img height="500"  alt="image" src="https://github.com/user-attachments/assets/3d8cc873-abeb-4185-aa7f-213244359491" />
 
