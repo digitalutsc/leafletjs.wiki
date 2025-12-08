@@ -51,7 +51,7 @@ Ensure csv format is same as below
 
    <img width="300" alt="image" src="https://github.com/user-attachments/assets/88d3ee90-adb4-4aaf-9de3-25e8cffdac9d" />
 
-   b. In format, click settings next to GEOJSON. Map Data Sources should be "geolocation", Geolocation should be "Coordinates" and Title Field should be "Title"
+   b. In format, click settings next to GEOJSON. Map Data Sources should be "geolocation", Geolocation should be "Coordinates".
 
    c. In pager, change "Use Pager: Display All Items"
 
@@ -60,7 +60,8 @@ Ensure csv format is same as below
    e. Save
 
 4. Visit path (e.g.https://islandora.dev/geojson-export) and copy the text and save to a json file. Json ouput should look as follow.
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/4408c9a5-ac60-48f4-810a-7ae9a4913919" />
+   <img width="400"  alt="image" src="https://github.com/user-attachments/assets/4a63909e-5c32-4701-95c5-9f833f488983" />
+
 
 
 # Using module
