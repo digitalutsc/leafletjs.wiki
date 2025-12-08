@@ -36,6 +36,33 @@ Ensure csv format is same as below
 
 <img width="1000"  alt="image" src="https://github.com/user-attachments/assets/25cc2ce1-a194-4332-9f5f-7d482f7f1bca" />
 
+
+# Using Views Geojson module to generate json
+1. Download and enable [module](https://www.drupal.org/project/views_geojson) 
+2. Go to views and add view
+
+   a. In View Settings, "Show: Index Default Solr Content Index for Islandora Lite"
+
+   b. Check "Create a page"
+
+3. Click "+Add" for displays and add GEOJSON Export
+
+   a. Have fields configured like this 
+
+   <img width="300" alt="image" src="https://github.com/user-attachments/assets/88d3ee90-adb4-4aaf-9de3-25e8cffdac9d" />
+
+   b. In format, click settings next to GEOJSON. Map Data Sources should be "geolocation", Geolocation should be "Coordinates" and Title Field should be "Title"
+
+   c. In pager, change "Use Pager: Display All Items"
+
+   d. Add a path to GEOJSON export (e.g./geojson-export)
+
+   e. Save
+
+4. Visit path (e.g.https://islandora.dev/geojson-export) and copy the text and save to a json file. Json ouput should look as follow.
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/4408c9a5-ac60-48f4-810a-7ae9a4913919" />
+
+
 # Using module
 1. Install module
 2. Place block
@@ -46,13 +73,14 @@ Ensure csv format is same as below
 
    c. Search for "LeafletJS"
 
-   d. In block configuration, change configuration as needed. Upload the csv generated in Location Data File
+   d. In block configuration, change configuration as needed. Upload the csv or json file in Location Data File
 
    <img width="500" alt="image" src="https://github.com/user-attachments/assets/b02606a3-e734-4502-944f-95b717139f4c" />
 
-   Note: The file will be converted into .txt format with new file name after saving. Title and Coordinates row is required for a valid location marker
+   Note: The file will be converted into .txt format with new file name after saving. 
 
    e. Save
+
 
 # 10,000 locations map 
 
