@@ -60,6 +60,7 @@ Ensure csv format is same as below
    e. Save
 
 4. Visit path (e.g.https://islandora.dev/geojson-export) and copy the text and save to a json file. Json ouput should look as follow.
+
    <img width="400"  alt="image" src="https://github.com/user-attachments/assets/4a63909e-5c32-4701-95c5-9f833f488983" />
 
 
