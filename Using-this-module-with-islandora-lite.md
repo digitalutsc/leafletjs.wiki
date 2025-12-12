@@ -59,9 +59,20 @@ Ensure csv format is same as below
 
    e. Save
 
-4. Visit path (e.g.https://islandora.dev/geojson-export) and copy the text and save to a json file. Json ouput should look as follow.
+4. Visit path (e.g.https://islandora.dev/geojson-export) and copy the text and save to a json file. Json ouput should look as below.
+
+       You may encounter an error when visiting the page if you export a large data set (>5000). Run the following code in drush for the json file.
+
+          Replace as needed
+          * geojson_export: view machine name
+          * geojson_export_1: Geojson Export's machine name
+
+          `php -d memory_limit=-1 vendor/drush/drush/drush views:execute geojson_export geojson_export_1 > map.json`
+
 
    <img width="400"  alt="image" src="https://github.com/user-attachments/assets/4a63909e-5c32-4701-95c5-9f833f488983" />
+
+   
 
 
 
@@ -84,7 +95,7 @@ Ensure csv format is same as below
    e. Save
 
 
-# 10,000 locations map 
+# 10,000 locations map Example 
 
 <img height="500"  alt="image" src="https://github.com/user-attachments/assets/d1a4b317-7d74-4d45-ad85-990de8888fd4" />
 
