@@ -90,7 +90,7 @@ Ensure csv format is same as below
 
    <img width="500" alt="image" src="https://github.com/user-attachments/assets/b02606a3-e734-4502-944f-95b717139f4c" />
 
-   Note: The file will be converted into .txt format with new file name after saving. 
+   Note: The file will be converted into .js format with new file name after saving. 
 
    e. Save
 
